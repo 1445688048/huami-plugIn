@@ -1,0 +1,101 @@
+{
+  "route": {
+    "name": "黄岩九峰越野大师赛最终版",
+    "creator": "Garmin Desktop App",
+    "metadata": {
+      "time": "2026-04-09T08:22:36Z",
+      "bounds": {
+        "maxlat": 28.644225960597396,
+        "maxlon": 121.31803999654949,
+        "minlat": 28.611849015578628,
+        "minlon": 121.2726519908756
+      }
+    },
+    "trackPointCount": 9630,
+    "waypointCount": 4,
+    "totalDistanceKm": 29.326,
+    "totalElevationGainM": 2428,
+    "totalElevationLossM": 2423,
+    "minElevationM": 4,
+    "maxElevationM": 523,
+    "start": {
+      "lat": 28.643377041444182,
+      "lon": 121.2726519908756,
+      "elevationM": 13,
+      "time": null
+    },
+    "finish": {
+      "lat": 28.643402019515634,
+      "lon": 121.27269700169563,
+      "elevationM": 18,
+      "time": null
+    }
+  },
+  "stations": [
+    {
+      "id": "CP1",
+      "name": "药山村",
+      "km": 6.768,
+      "gain": 592,
+      "loss": 549,
+      "segment": {
+        "distanceKm": 6.768,
+        "elevationGainM": 592,
+        "elevationLossM": 549
+      },
+      "nearestM": 3
+    },
+    {
+      "id": "CP2",
+      "name": "黄绾纪念馆",
+      "km": 13.231,
+      "gain": 1022,
+      "loss": 1004,
+      "segment": {
+        "distanceKm": 6.463,
+        "elevationGainM": 430,
+        "elevationLossM": 455
+      },
+      "nearestM": 3
+    },
+    {
+      "id": "CP3",
+      "name": "唐家岙",
+      "km": 18.367,
+      "gain": 1441,
+      "loss": 1442,
+      "segment": {
+        "distanceKm": 5.136,
+        "elevationGainM": 419,
+        "elevationLossM": 438
+      },
+      "nearestM": 3
+    },
+    {
+      "id": "CP4",
+      "name": "老鼠沿杠",
+      "km": 23.207,
+      "gain": 2067,
+      "loss": 1698,
+      "segment": {
+        "distanceKm": 4.84,
+        "elevationGainM": 626,
+        "elevationLossM": 256
+      },
+      "nearestM": 3
+    },
+    {
+      "id": "FINISH",
+      "name": "终点",
+      "km": 29.326,
+      "gain": 2428,
+      "loss": 2423,
+      "segment": {
+        "distanceKm": 6.119,
+        "elevationGainM": 361,
+        "elevationLossM": 725
+      },
+      "nearestM": 0
+    }
+  ]
+}

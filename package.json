@@ -1,0 +1,18 @@
+{
+  "name": "zepp-os-watch-workspace",
+  "version": "1.0.0",
+  "description": "Workspace for Zepp OS workout extensions and watch apps.",
+  "scripts": {
+    "zeus": "zeus",
+    "t-rex3:build": "npm --prefix apps/t-rex3-pro-workout run build",
+    "t-rex3:dev": "npm --prefix apps/t-rex3-pro-workout run dev",
+    "t-rex3:preview": "npm --prefix apps/t-rex3-pro-workout run preview",
+    "t-rex3:prune": "npm --prefix apps/t-rex3-pro-workout run prune"
+  },
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@zeppos/zeus-cli": "^1.9.0"
+  },
+  "private": true
+}

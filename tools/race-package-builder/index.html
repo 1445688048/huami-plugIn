@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Race Package Builder</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="topbar">
+        <div>
+          <h1>Race Package Builder</h1>
+          <p>GPX + 计划图 -> Zepp 越野跑比赛包 JSON · <span id="appVersion">loading</span></p>
+        </div>
+        <button id="downloadJson" class="primary" disabled>下载 JSON</button>
+      </header>
+
+      <section class="panel setup">
+        <div class="field">
+          <label for="gpxFile">GPX 路线</label>
+          <input id="gpxFile" type="file" accept=".gpx,application/gpx+xml,text/xml" />
+        </div>
+        <div class="field">
+          <label for="planImage">计划图片</label>
+          <input id="planImage" type="file" accept="image/*" />
+        </div>
+        <div class="field compact">
+          <label for="sampleEvery">采样间隔</label>
+          <select id="sampleEvery">
+            <option value="15">15m</option>
+            <option value="25" selected>25m</option>
+            <option value="50">50m</option>
+          </select>
+        </div>
+        <div class="field compact">
+          <label for="elevationProfile">爬升口径</label>
+          <select id="elevationProfile">
+            <option value="official" selected>官方近似</option>
+            <option value="zepp">Zepp 近似</option>
+            <option value="plan">计划图接近</option>
+            <option value="strong">强过滤</option>
+            <option value="raw">原始 GPX</option>
+            <option value="custom">已校准</option>
+          </select>
+        </div>
+        <div class="field compact">
+          <label for="targetGain">官方爬升</label>
+          <input id="targetGain" placeholder="如 4600" inputmode="numeric" />
+        </div>
+        <div class="field compact align-end">
+          <label>&nbsp;</label>
+          <button id="matchGain" class="ghost" type="button">匹配爬升</button>
+        </div>
+        <div class="field compact">
+          <label for="startTime">起跑时间</label>
+          <input id="startTime" placeholder="图片识别" inputmode="numeric" />
+          <span id="startTimeSource" class="field-hint">等待识别</span>
+        </div>
+      </section>
+
+      <section class="grid">
+        <article class="panel">
+          <div class="section-head">
+            <h2>赛事信息</h2>
+            <span id="parseStatus" class="status">等待 GPX</span>
+          </div>
+          <div class="race-form">
+            <label>
+              完整名称
+              <input id="raceName" placeholder="从 GPX 自动读取" />
+            </label>
+            <label>
+              短标题
+              <input id="shortName" placeholder="例如：九峰大师" />
+            </label>
+            <label>
+              比赛 ID
+              <input id="raceId" placeholder="自动生成，可修改" />
+            </label>
+          </div>
+          <div id="routeSummary" class="summary"></div>
+        </article>
+
+        <article class="panel image-panel">
+          <div class="section-head">
+            <h2>计划图参考</h2>
+            <div class="actions">
+              <button id="runOcr" class="ghost" type="button" disabled>识别计划图</button>
+              <button id="loadJiufengPlan" class="ghost" type="button">九峰示例</button>
+            </div>
+          </div>
+          <div id="ocrStatus" class="ocr-status">上传图片后可 OCR 自动填表</div>
+          <div class="image-wrap">
+            <img id="imagePreview" alt="计划图预览" />
+            <p id="imageEmpty">上传计划图后在这里校对站点时间和关门时间</p>
+          </div>
+          <details class="ocr-raw">
+            <summary>OCR 原文</summary>
+            <pre id="ocrRaw"></pre>
+          </details>
+        </article>
+      </section>
+
+      <section class="panel ai-panel">
+        <div class="section-head">
+          <h2>AI 计划导入</h2>
+          <div class="actions">
+            <button id="copyAiPrompt" class="ghost" type="button">复制提示词</button>
+            <button id="applyAiPlan" class="primary" type="button">导入计划</button>
+          </div>
+        </div>
+        <p class="hint">把计划图片发给云端 AI，让它只输出计划 JSON，然后粘贴到这里。GPX 仍由本网页本地解析。</p>
+        <div class="ai-cloud">
+          <label>
+            Gemini API Key
+            <input id="geminiApiKey" type="password" value="AIzaSyBrfbePgCWI8iaQMAJa3kMbKEG20CLK-uY" autocomplete="off" />
+          </label>
+          <label>
+            模型
+            <input id="geminiModel" value="gemini-2.5-flash" />
+          </label>
+          <button id="runCloudAi" class="primary" type="button">云端识别并生成</button>
+        </div>
+        <textarea id="aiPlanInput" spellcheck="false" placeholder='粘贴 AI 输出，例如 {"startClockTime":"06:00","stations":[{"id":"CP1","targetClockTime":"07:18","cutoffClockTime":"08:30"}]}'></textarea>
+        <pre id="aiPlanStatus" class="mini-status"></pre>
+      </section>
+
+      <section class="panel stations-panel">
+        <div class="section-head">
+          <h2>站点计划</h2>
+          <div class="actions">
+            <button id="addStation" class="ghost" type="button">新增站点</button>
+            <button id="generateJson" class="primary" type="button" disabled>生成 JSON</button>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>名称</th>
+                <th>路线 km</th>
+                <th>累计爬升</th>
+                <th>目标用时</th>
+                <th>目标时刻</th>
+                <th>关门用时</th>
+                <th>关门时刻</th>
+              </tr>
+            </thead>
+            <tbody id="stationRows"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="panel output-panel">
+        <div class="section-head">
+          <h2>输出</h2>
+          <button id="copyJson" class="ghost" type="button" disabled>复制</button>
+        </div>
+        <textarea id="jsonOutput" spellcheck="false" placeholder="生成后的 race-package.json 会显示在这里"></textarea>
+      </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,206 @@
+{
+  "route": {
+    "name": "黄岩九峰越野大师赛最终版",
+    "creator": "Garmin Desktop App",
+    "metadata": {
+      "time": "2026-04-09T08:22:36Z",
+      "bounds": {
+        "maxlat": 28.644225960597396,
+        "maxlon": 121.31803999654949,
+        "minlat": 28.611849015578628,
+        "minlon": 121.2726519908756
+      }
+    },
+    "trackPointCount": 9630,
+    "waypointCount": 4,
+    "totalDistanceKm": 29.326,
+    "totalElevationGainM": 2428,
+    "totalElevationLossM": 2423,
+    "minElevationM": 4,
+    "maxElevationM": 523,
+    "start": {
+      "lat": 28.643377041444182,
+      "lon": 121.2726519908756,
+      "elevationM": 13,
+      "time": null
+    },
+    "finish": {
+      "lat": 28.643402019515634,
+      "lon": 121.27269700169563,
+      "elevationM": 18,
+      "time": null
+    },
+    "planSummary": {
+      "distanceKm": 29.3,
+      "elevationGainM": 2079,
+      "elevationLossM": 2049,
+      "targetElapsedMin": 285,
+      "targetClockTime": "12:05",
+      "avgPaceSecPerKm": 559
+    }
+  },
+  "plan": {
+    "source": "plan-pace-card.png",
+    "title": "CAN BE SLOW DON'T STOP 安全完赛",
+    "extractedManuallyAt": "2026-04-29T03:03:34.500Z",
+    "startClockTime": "07:20",
+    "total": {
+      "distanceKm": 29.3,
+      "elevationGainM": 2079,
+      "elevationLossM": 2049,
+      "targetElapsedMin": 285,
+      "targetClockTime": "12:05",
+      "avgPaceSecPerKm": 559
+    },
+    "stations": [
+      {
+        "id": "START",
+        "name": "九峰公园西大...",
+        "kind": "start",
+        "segmentDistanceKm": 0,
+        "courseDistanceKm": 0,
+        "segmentElevationGainM": 0,
+        "segmentElevationLossM": 0,
+        "segmentElapsedMin": 0,
+        "targetElapsedMin": 0,
+        "targetClockTime": "07:20",
+        "segmentPaceSecPerKm": null,
+        "cutoffElapsedMin": null,
+        "cutoffClockTime": null
+      },
+      {
+        "id": "CP1",
+        "name": "药山村",
+        "segmentDistanceKm": 6.84,
+        "courseDistanceKm": 6.84,
+        "segmentElevationGainM": 558,
+        "segmentElevationLossM": 515,
+        "segmentElapsedMin": 67,
+        "targetElapsedMin": 67,
+        "targetClockTime": "08:27",
+        "segmentPaceSecPerKm": 561,
+        "cutoffElapsedMin": null,
+        "cutoffClockTime": null
+      },
+      {
+        "id": "CP2",
+        "name": "黄绾纪念馆",
+        "segmentDistanceKm": 6.37,
+        "courseDistanceKm": 13.21,
+        "segmentElevationGainM": 364,
+        "segmentElevationLossM": 377,
+        "segmentElapsedMin": 57,
+        "targetElapsedMin": 124,
+        "targetClockTime": "09:24",
+        "segmentPaceSecPerKm": 512,
+        "cutoffElapsedMin": 195,
+        "cutoffClockTime": "10:35"
+      },
+      {
+        "id": "CP3",
+        "name": "唐家岙",
+        "segmentDistanceKm": 5.3,
+        "courseDistanceKm": 18.51,
+        "segmentElevationGainM": 286,
+        "segmentElevationLossM": 365,
+        "segmentElapsedMin": 48,
+        "targetElapsedMin": 172,
+        "targetClockTime": "10:12",
+        "segmentPaceSecPerKm": 510,
+        "cutoffElapsedMin": 255,
+        "cutoffClockTime": "11:35"
+      },
+      {
+        "id": "CP4",
+        "name": "老鼠沿杠",
+        "segmentDistanceKm": 4.58,
+        "courseDistanceKm": 23.09,
+        "segmentElevationGainM": 521,
+        "segmentElevationLossM": 103,
+        "segmentElapsedMin": 57,
+        "targetElapsedMin": 230,
+        "targetClockTime": "11:10",
+        "segmentPaceSecPerKm": 716,
+        "cutoffElapsedMin": 330,
+        "cutoffClockTime": "12:50"
+      },
+      {
+        "id": "FINISH",
+        "name": "九峰公园西大...",
+        "kind": "finish",
+        "segmentDistanceKm": 6.21,
+        "courseDistanceKm": 29.3,
+        "segmentElevationGainM": 350,
+        "segmentElevationLossM": 689,
+        "segmentElapsedMin": 54,
+        "targetElapsedMin": 285,
+        "targetClockTime": "12:05",
+        "segmentPaceSecPerKm": 529,
+        "cutoffElapsedMin": 405,
+        "cutoffClockTime": "14:05"
+      }
+    ]
+  },
+  "stations": [
+    {
+      "id": "CP1",
+      "name": "药山村",
+      "planKm": 6.84,
+      "gpxKm": 6.768,
+      "planGain": 558,
+      "gpxGain": 592,
+      "targetElapsedMin": 67,
+      "cutoffElapsedMin": null,
+      "targetClockTime": "08:27",
+      "cutoffClockTime": null
+    },
+    {
+      "id": "CP2",
+      "name": "黄绾纪念馆",
+      "planKm": 13.21,
+      "gpxKm": 13.231,
+      "planGain": 922,
+      "gpxGain": 1022,
+      "targetElapsedMin": 124,
+      "cutoffElapsedMin": 195,
+      "targetClockTime": "09:24",
+      "cutoffClockTime": "10:35"
+    },
+    {
+      "id": "CP3",
+      "name": "唐家岙",
+      "planKm": 18.51,
+      "gpxKm": 18.367,
+      "planGain": 1208,
+      "gpxGain": 1441,
+      "targetElapsedMin": 172,
+      "cutoffElapsedMin": 255,
+      "targetClockTime": "10:12",
+      "cutoffClockTime": "11:35"
+    },
+    {
+      "id": "CP4",
+      "name": "老鼠沿杠",
+      "planKm": 23.09,
+      "gpxKm": 23.207,
+      "planGain": 1729,
+      "gpxGain": 2067,
+      "targetElapsedMin": 230,
+      "cutoffElapsedMin": 330,
+      "targetClockTime": "11:10",
+      "cutoffClockTime": "12:50"
+    },
+    {
+      "id": "FINISH",
+      "name": "九峰公园西大...",
+      "planKm": 29.3,
+      "gpxKm": 29.326,
+      "planGain": 2079,
+      "gpxGain": 2428,
+      "targetElapsedMin": 285,
+      "cutoffElapsedMin": 405,
+      "targetClockTime": "12:05",
+      "cutoffClockTime": "14:05"
+    }
+  ]
+}

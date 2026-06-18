@@ -1,0 +1,596 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-04-29T03:03:34.501Z",
+  "raceName": "黄岩九峰越野大师赛最终版",
+  "sourceFiles": {
+    "gpx": "data/source/30k.gpx",
+    "planRtfd": "data/source/plan.rtfd",
+    "planImage": "data/source/plan-pace-card.png"
+  },
+  "planSourceStatus": {
+    "parsedPlanData": true,
+    "preferredPlanSource": "planImage",
+    "note": "Plan fields were extracted from IMG_1003.PNG. GPX-derived route values are kept for comparison and navigation; UI calculations should prefer plan values where present."
+  },
+  "route": {
+    "name": "黄岩九峰越野大师赛最终版",
+    "creator": "Garmin Desktop App",
+    "metadata": {
+      "time": "2026-04-09T08:22:36Z",
+      "bounds": {
+        "maxlat": 28.644225960597396,
+        "maxlon": 121.31803999654949,
+        "minlat": 28.611849015578628,
+        "minlon": 121.2726519908756
+      }
+    },
+    "trackPointCount": 9630,
+    "waypointCount": 4,
+    "totalDistanceKm": 29.326,
+    "totalElevationGainM": 2428,
+    "totalElevationLossM": 2423,
+    "minElevationM": 4,
+    "maxElevationM": 523,
+    "start": {
+      "lat": 28.643377041444182,
+      "lon": 121.2726519908756,
+      "elevationM": 13,
+      "time": null
+    },
+    "finish": {
+      "lat": 28.643402019515634,
+      "lon": 121.27269700169563,
+      "elevationM": 18,
+      "time": null
+    },
+    "planSummary": {
+      "distanceKm": 29.3,
+      "elevationGainM": 2079,
+      "elevationLossM": 2049,
+      "targetElapsedMin": 285,
+      "targetClockTime": "12:05",
+      "avgPaceSecPerKm": 559
+    }
+  },
+  "stations": [
+    {
+      "id": "CP1",
+      "name": "药山村",
+      "sourceName": "CP1药山村",
+      "kind": "checkpoint",
+      "lat": 28.61762179993093,
+      "lon": 121.28614844754338,
+      "gpxElevationM": 62,
+      "courseDistanceKm": 6.768,
+      "cumulativeElevationGainM": 592,
+      "cumulativeElevationLossM": 549,
+      "segmentFromPrevious": {
+        "distanceKm": 6.768,
+        "elevationGainM": 592,
+        "elevationLossM": 549
+      },
+      "cutoffElapsedMin": null,
+      "targetElapsedMin": 67,
+      "notes": "经度: 121.286736\n          纬度: 28.617685\n          海拔: 0.0\n          时间: 2017-10-23 11:50:55",
+      "nearestTrackPoint": {
+        "index": 2401,
+        "distanceToWaypointM": 3,
+        "lat": 28.617595983669162,
+        "lon": 121.28613998182118,
+        "elevationM": 56
+      },
+      "displayName": "药山村",
+      "plan": {
+        "source": "planImage",
+        "segmentDistanceKm": 6.84,
+        "courseDistanceKm": 6.84,
+        "segmentElevationGainM": 558,
+        "segmentElevationLossM": 515,
+        "segmentElapsedMin": 67,
+        "segmentPaceSecPerKm": 561,
+        "targetElapsedMin": 67,
+        "targetClockTime": "08:27",
+        "cutoffElapsedMin": null,
+        "cutoffClockTime": null
+      },
+      "preferred": {
+        "courseDistanceKm": 6.768,
+        "cumulativeElevationGainM": 592,
+        "cumulativeElevationLossM": 549,
+        "targetElapsedMin": 67,
+        "cutoffElapsedMin": null
+      },
+      "targetClockTime": "08:27",
+      "cutoffClockTime": null,
+      "sourceComparison": {
+        "gpxCourseDistanceKm": 6.768,
+        "planCourseDistanceKm": 6.84,
+        "distanceDeltaKm": 0.072,
+        "gpxCumulativeElevationGainM": 592,
+        "planCumulativeElevationGainM": 558,
+        "elevationGainDeltaM": -34,
+        "gpxCumulativeElevationLossM": 549,
+        "planCumulativeElevationLossM": 515,
+        "elevationLossDeltaM": -34
+      }
+    },
+    {
+      "id": "CP2",
+      "name": "黄绾纪念馆",
+      "sourceName": "CP2黄绾纪念馆",
+      "kind": "checkpoint",
+      "lat": 28.618288496509194,
+      "lon": 121.3063451461494,
+      "gpxElevationM": 51,
+      "courseDistanceKm": 13.231,
+      "cumulativeElevationGainM": 1022,
+      "cumulativeElevationLossM": 1004,
+      "segmentFromPrevious": {
+        "distanceKm": 6.463,
+        "elevationGainM": 430,
+        "elevationLossM": 455
+      },
+      "cutoffElapsedMin": 195,
+      "targetElapsedMin": 124,
+      "notes": "经度: 121.30655\n          纬度: 28.618195\n          海拔: 0.0\n          时间: 2017-10-23 11:54:57",
+      "nearestTrackPoint": {
+        "index": 4712,
+        "distanceToWaypointM": 3,
+        "lat": 28.618265027180314,
+        "lon": 121.30636702291667,
+        "elevationM": 30.6
+      },
+      "displayName": "黄绾纪念馆",
+      "plan": {
+        "source": "planImage",
+        "segmentDistanceKm": 6.37,
+        "courseDistanceKm": 13.21,
+        "segmentElevationGainM": 364,
+        "segmentElevationLossM": 377,
+        "segmentElapsedMin": 57,
+        "segmentPaceSecPerKm": 512,
+        "targetElapsedMin": 124,
+        "targetClockTime": "09:24",
+        "cutoffElapsedMin": 195,
+        "cutoffClockTime": "10:35"
+      },
+      "preferred": {
+        "courseDistanceKm": 13.231,
+        "cumulativeElevationGainM": 1022,
+        "cumulativeElevationLossM": 1004,
+        "targetElapsedMin": 124,
+        "cutoffElapsedMin": 195
+      },
+      "targetClockTime": "09:24",
+      "cutoffClockTime": "10:35",
+      "sourceComparison": {
+        "gpxCourseDistanceKm": 13.231,
+        "planCourseDistanceKm": 13.21,
+        "distanceDeltaKm": -0.021,
+        "gpxCumulativeElevationGainM": 1022,
+        "planCumulativeElevationGainM": 922,
+        "elevationGainDeltaM": -100,
+        "gpxCumulativeElevationLossM": 1004,
+        "planCumulativeElevationLossM": 892,
+        "elevationLossDeltaM": -112
+      }
+    },
+    {
+      "id": "CP3",
+      "name": "唐家岙",
+      "sourceName": "CP3唐家岙",
+      "kind": "checkpoint",
+      "lat": 28.64198539406061,
+      "lon": 121.31452445872128,
+      "gpxElevationM": null,
+      "courseDistanceKm": 18.367,
+      "cumulativeElevationGainM": 1441,
+      "cumulativeElevationLossM": 1442,
+      "segmentFromPrevious": {
+        "distanceKm": 5.136,
+        "elevationGainM": 419,
+        "elevationLossM": 438
+      },
+      "cutoffElapsedMin": 255,
+      "targetElapsedMin": 172,
+      "notes": "经度: 121.31199\n          纬度: 28.641325\n          海拔: 0.0\n          时间: 2017-10-23 11:56:08",
+      "nearestTrackPoint": {
+        "index": 6532,
+        "distanceToWaypointM": 3,
+        "lat": 28.641972988843918,
+        "lon": 121.31449503824115,
+        "elevationM": 12
+      },
+      "displayName": "唐家岙",
+      "plan": {
+        "source": "planImage",
+        "segmentDistanceKm": 5.3,
+        "courseDistanceKm": 18.51,
+        "segmentElevationGainM": 286,
+        "segmentElevationLossM": 365,
+        "segmentElapsedMin": 48,
+        "segmentPaceSecPerKm": 510,
+        "targetElapsedMin": 172,
+        "targetClockTime": "10:12",
+        "cutoffElapsedMin": 255,
+        "cutoffClockTime": "11:35"
+      },
+      "preferred": {
+        "courseDistanceKm": 18.367,
+        "cumulativeElevationGainM": 1441,
+        "cumulativeElevationLossM": 1442,
+        "targetElapsedMin": 172,
+        "cutoffElapsedMin": 255
+      },
+      "targetClockTime": "10:12",
+      "cutoffClockTime": "11:35",
+      "sourceComparison": {
+        "gpxCourseDistanceKm": 18.367,
+        "planCourseDistanceKm": 18.51,
+        "distanceDeltaKm": 0.143,
+        "gpxCumulativeElevationGainM": 1441,
+        "planCumulativeElevationGainM": 1208,
+        "elevationGainDeltaM": -233,
+        "gpxCumulativeElevationLossM": 1442,
+        "planCumulativeElevationLossM": 1257,
+        "elevationLossDeltaM": -185
+      }
+    },
+    {
+      "id": "CP4",
+      "name": "老鼠沿杠",
+      "sourceName": "CP4老鼠沿杠",
+      "kind": "checkpoint",
+      "lat": 28.641315679997206,
+      "lon": 121.287587787956,
+      "gpxElevationM": 352,
+      "courseDistanceKm": 23.207,
+      "cumulativeElevationGainM": 2067,
+      "cumulativeElevationLossM": 1698,
+      "segmentFromPrevious": {
+        "distanceKm": 4.84,
+        "elevationGainM": 626,
+        "elevationLossM": 256
+      },
+      "cutoffElapsedMin": 330,
+      "targetElapsedMin": 230,
+      "notes": "经度: 121.288025\n          纬度: 28.640657\n          海拔: 0.0\n          时间: 2017-10-23 11:57:28",
+      "nearestTrackPoint": {
+        "index": 8148,
+        "distanceToWaypointM": 3,
+        "lat": 28.64129397086799,
+        "lon": 121.28756700083613,
+        "elevationM": 382
+      },
+      "displayName": "老鼠沿杠",
+      "plan": {
+        "source": "planImage",
+        "segmentDistanceKm": 4.58,
+        "courseDistanceKm": 23.09,
+        "segmentElevationGainM": 521,
+        "segmentElevationLossM": 103,
+        "segmentElapsedMin": 57,
+        "segmentPaceSecPerKm": 716,
+        "targetElapsedMin": 230,
+        "targetClockTime": "11:10",
+        "cutoffElapsedMin": 330,
+        "cutoffClockTime": "12:50"
+      },
+      "preferred": {
+        "courseDistanceKm": 23.207,
+        "cumulativeElevationGainM": 2067,
+        "cumulativeElevationLossM": 1698,
+        "targetElapsedMin": 230,
+        "cutoffElapsedMin": 330
+      },
+      "targetClockTime": "11:10",
+      "cutoffClockTime": "12:50",
+      "sourceComparison": {
+        "gpxCourseDistanceKm": 23.207,
+        "planCourseDistanceKm": 23.09,
+        "distanceDeltaKm": -0.117,
+        "gpxCumulativeElevationGainM": 2067,
+        "planCumulativeElevationGainM": 1729,
+        "elevationGainDeltaM": -338,
+        "gpxCumulativeElevationLossM": 1698,
+        "planCumulativeElevationLossM": 1360,
+        "elevationLossDeltaM": -338
+      }
+    },
+    {
+      "id": "FINISH",
+      "name": "终点",
+      "sourceName": "Route finish",
+      "kind": "finish",
+      "lat": 28.643402019515634,
+      "lon": 121.27269700169563,
+      "gpxElevationM": 18,
+      "courseDistanceKm": 29.326,
+      "cumulativeElevationGainM": 2428,
+      "cumulativeElevationLossM": 2423,
+      "segmentFromPrevious": {
+        "distanceKm": 6.119,
+        "elevationGainM": 361,
+        "elevationLossM": 725
+      },
+      "cutoffElapsedMin": 405,
+      "targetElapsedMin": 285,
+      "notes": null,
+      "nearestTrackPoint": {
+        "index": 9629,
+        "distanceToWaypointM": 0,
+        "lat": 28.643402019515634,
+        "lon": 121.27269700169563,
+        "elevationM": 18
+      },
+      "displayName": "九峰公园西大...",
+      "plan": {
+        "source": "planImage",
+        "segmentDistanceKm": 6.21,
+        "courseDistanceKm": 29.3,
+        "segmentElevationGainM": 350,
+        "segmentElevationLossM": 689,
+        "segmentElapsedMin": 54,
+        "segmentPaceSecPerKm": 529,
+        "targetElapsedMin": 285,
+        "targetClockTime": "12:05",
+        "cutoffElapsedMin": 405,
+        "cutoffClockTime": "14:05"
+      },
+      "preferred": {
+        "courseDistanceKm": 29.326,
+        "cumulativeElevationGainM": 2428,
+        "cumulativeElevationLossM": 2423,
+        "targetElapsedMin": 285,
+        "cutoffElapsedMin": 405
+      },
+      "targetClockTime": "12:05",
+      "cutoffClockTime": "14:05",
+      "sourceComparison": {
+        "gpxCourseDistanceKm": 29.326,
+        "planCourseDistanceKm": 29.3,
+        "distanceDeltaKm": -0.026,
+        "gpxCumulativeElevationGainM": 2428,
+        "planCumulativeElevationGainM": 2079,
+        "elevationGainDeltaM": -349,
+        "gpxCumulativeElevationLossM": 2423,
+        "planCumulativeElevationLossM": 2049,
+        "elevationLossDeltaM": -374
+      }
+    }
+  ],
+  "rawWaypoints": [
+    {
+      "index": 1,
+      "name": "CP1药山村",
+      "lat": 28.61762179993093,
+      "lon": 121.28614844754338,
+      "elevationM": 62,
+      "time": "2021-04-20T07:27:36Z",
+      "comment": "经度: 121.286736\n          纬度: 28.617685\n          海拔: 0.0\n          时间: 2017-10-23 11:50:55",
+      "description": "经度: 121.286736\n          纬度: 28.617685\n          海拔: 0.0\n          时间: 2017-10-23 11:50:55",
+      "symbol": "Flag, Blue",
+      "type": "user",
+      "courseDistanceKm": 6.768,
+      "cumulativeElevationGainM": 592,
+      "cumulativeElevationLossM": 549,
+      "nearestTrackPoint": {
+        "index": 2401,
+        "distanceToWaypointM": 3,
+        "lat": 28.617595983669162,
+        "lon": 121.28613998182118,
+        "elevationM": 56
+      }
+    },
+    {
+      "index": 2,
+      "name": "CP2黄绾纪念馆",
+      "lat": 28.618288496509194,
+      "lon": 121.3063451461494,
+      "elevationM": 51,
+      "time": "2021-04-20T07:27:36Z",
+      "comment": "经度: 121.30655\n          纬度: 28.618195\n          海拔: 0.0\n          时间: 2017-10-23 11:54:57",
+      "description": "经度: 121.30655\n          纬度: 28.618195\n          海拔: 0.0\n          时间: 2017-10-23 11:54:57",
+      "symbol": "Flag, Blue",
+      "type": "user",
+      "courseDistanceKm": 13.231,
+      "cumulativeElevationGainM": 1022,
+      "cumulativeElevationLossM": 1004,
+      "nearestTrackPoint": {
+        "index": 4712,
+        "distanceToWaypointM": 3,
+        "lat": 28.618265027180314,
+        "lon": 121.30636702291667,
+        "elevationM": 30.6
+      }
+    },
+    {
+      "index": 3,
+      "name": "CP3唐家岙",
+      "lat": 28.64198539406061,
+      "lon": 121.31452445872128,
+      "time": "2021-04-20T07:27:36Z",
+      "comment": "经度: 121.31199\n          纬度: 28.641325\n          海拔: 0.0\n          时间: 2017-10-23 11:56:08",
+      "description": "经度: 121.31199\n          纬度: 28.641325\n          海拔: 0.0\n          时间: 2017-10-23 11:56:08",
+      "symbol": "Flag, Blue",
+      "type": "user",
+      "courseDistanceKm": 18.367,
+      "cumulativeElevationGainM": 1441,
+      "cumulativeElevationLossM": 1442,
+      "nearestTrackPoint": {
+        "index": 6532,
+        "distanceToWaypointM": 3,
+        "lat": 28.641972988843918,
+        "lon": 121.31449503824115,
+        "elevationM": 12
+      }
+    },
+    {
+      "index": 4,
+      "name": "CP4老鼠沿杠",
+      "lat": 28.641315679997206,
+      "lon": 121.287587787956,
+      "elevationM": 352,
+      "time": "2021-04-20T07:27:36Z",
+      "comment": "经度: 121.288025\n          纬度: 28.640657\n          海拔: 0.0\n          时间: 2017-10-23 11:57:28",
+      "description": "经度: 121.288025\n          纬度: 28.640657\n          海拔: 0.0\n          时间: 2017-10-23 11:57:28",
+      "symbol": "Flag, Blue",
+      "type": "user",
+      "courseDistanceKm": 23.207,
+      "cumulativeElevationGainM": 2067,
+      "cumulativeElevationLossM": 1698,
+      "nearestTrackPoint": {
+        "index": 8148,
+        "distanceToWaypointM": 3,
+        "lat": 28.64129397086799,
+        "lon": 121.28756700083613,
+        "elevationM": 382
+      }
+    }
+  ],
+  "calculationConfig": {
+    "nextStationBy": "courseDistanceKm",
+    "distanceUnit": "km",
+    "elevationUnit": "m",
+    "timeBase": "elapsed_minutes_from_workout_start",
+    "missingTargetPolicy": "hide_or_mark_unset",
+    "preferredDistanceSource": "gpx.courseDistanceKm",
+    "fallbackDistanceSource": "gpx.courseDistanceKm",
+    "preferredElevationSource": "gpx.cumulativeElevationGainM/cumulativeElevationLossM",
+    "targetTimeSource": "plan.targetElapsedMin",
+    "cutoffTimeSource": "plan.cutoffElapsedMin",
+    "startClockTimeSource": "plan.startClockTime"
+  },
+  "plan": {
+    "source": "plan-pace-card.png",
+    "title": "CAN BE SLOW DON'T STOP 安全完赛",
+    "extractedManuallyAt": "2026-04-29T03:03:34.500Z",
+    "startClockTime": "07:20",
+    "total": {
+      "distanceKm": 29.3,
+      "elevationGainM": 2079,
+      "elevationLossM": 2049,
+      "targetElapsedMin": 285,
+      "targetClockTime": "12:05",
+      "avgPaceSecPerKm": 559
+    },
+    "stations": [
+      {
+        "id": "START",
+        "name": "九峰公园西大...",
+        "kind": "start",
+        "segmentDistanceKm": 0,
+        "courseDistanceKm": 0,
+        "segmentElevationGainM": 0,
+        "segmentElevationLossM": 0,
+        "segmentElapsedMin": 0,
+        "targetElapsedMin": 0,
+        "targetClockTime": "07:20",
+        "segmentPaceSecPerKm": null,
+        "cutoffElapsedMin": null,
+        "cutoffClockTime": null
+      },
+      {
+        "id": "CP1",
+        "name": "药山村",
+        "segmentDistanceKm": 6.84,
+        "courseDistanceKm": 6.84,
+        "segmentElevationGainM": 558,
+        "segmentElevationLossM": 515,
+        "segmentElapsedMin": 67,
+        "targetElapsedMin": 67,
+        "targetClockTime": "08:27",
+        "segmentPaceSecPerKm": 561,
+        "cutoffElapsedMin": null,
+        "cutoffClockTime": null
+      },
+      {
+        "id": "CP2",
+        "name": "黄绾纪念馆",
+        "segmentDistanceKm": 6.37,
+        "courseDistanceKm": 13.21,
+        "segmentElevationGainM": 364,
+        "segmentElevationLossM": 377,
+        "segmentElapsedMin": 57,
+        "targetElapsedMin": 124,
+        "targetClockTime": "09:24",
+        "segmentPaceSecPerKm": 512,
+        "cutoffElapsedMin": 195,
+        "cutoffClockTime": "10:35"
+      },
+      {
+        "id": "CP3",
+        "name": "唐家岙",
+        "segmentDistanceKm": 5.3,
+        "courseDistanceKm": 18.51,
+        "segmentElevationGainM": 286,
+        "segmentElevationLossM": 365,
+        "segmentElapsedMin": 48,
+        "targetElapsedMin": 172,
+        "targetClockTime": "10:12",
+        "segmentPaceSecPerKm": 510,
+        "cutoffElapsedMin": 255,
+        "cutoffClockTime": "11:35"
+      },
+      {
+        "id": "CP4",
+        "name": "老鼠沿杠",
+        "segmentDistanceKm": 4.58,
+        "courseDistanceKm": 23.09,
+        "segmentElevationGainM": 521,
+        "segmentElevationLossM": 103,
+        "segmentElapsedMin": 57,
+        "targetElapsedMin": 230,
+        "targetClockTime": "11:10",
+        "segmentPaceSecPerKm": 716,
+        "cutoffElapsedMin": 330,
+        "cutoffClockTime": "12:50"
+      },
+      {
+        "id": "FINISH",
+        "name": "九峰公园西大...",
+        "kind": "finish",
+        "segmentDistanceKm": 6.21,
+        "courseDistanceKm": 29.3,
+        "segmentElevationGainM": 350,
+        "segmentElevationLossM": 689,
+        "segmentElapsedMin": 54,
+        "targetElapsedMin": 285,
+        "targetClockTime": "12:05",
+        "segmentPaceSecPerKm": 529,
+        "cutoffElapsedMin": 405,
+        "cutoffClockTime": "14:05"
+      }
+    ]
+  },
+  "start": {
+    "plannedClockTime": "07:20",
+    "timeBase": "elapsed_minutes_from_workout_start"
+  },
+  "dataSourcePolicy": {
+    "routeFacts": {
+      "source": "gpx",
+      "fields": [
+        "courseDistanceKm",
+        "cumulativeElevationGainM",
+        "cumulativeElevationLossM",
+        "lat",
+        "lon",
+        "nearestTrackPoint"
+      ],
+      "note": "Official route facts use GPX-derived values as the source of truth."
+    },
+    "planTargets": {
+      "source": "planImage",
+      "fields": [
+        "targetElapsedMin",
+        "targetClockTime",
+        "cutoffElapsedMin",
+        "cutoffClockTime",
+        "segmentElapsedMin",
+        "segmentPaceSecPerKm"
+      ],
+      "note": "Subjective pacing plan and cutoff information use the extracted pace-card image as the source of truth."
+    }
+  }
+}

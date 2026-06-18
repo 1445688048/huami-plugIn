@@ -1,0 +1,17 @@
+{
+  "name": "cross-country-run",
+  "version": "1.0.0",
+  "description": "Zepp OS trail running workout data page.",
+  "main": "app.js",
+  "scripts": {
+    "build": "../../node_modules/.bin/zeus build",
+    "dev": "../../node_modules/.bin/zeus dev",
+    "preview": "../../node_modules/.bin/zeus preview",
+    "prune": "../../node_modules/.bin/zeus prune"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@zeppos/device-types": "^3.0.0"
+  }
+}

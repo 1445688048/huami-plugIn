@@ -1,0 +1,79 @@
+{
+  "race": {
+    "id": "huangyan-jiufeng-30k-2026-dev",
+    "name": "黄岩九峰越野大师赛最终版",
+    "startClockTime": "07:20",
+    "timezone": "Asia/Shanghai"
+  },
+  "route": {
+    "name": "黄岩九峰越野大师赛最终版",
+    "rawTrackPointCount": 9630,
+    "sampledPointCount": 1105,
+    "sampleEveryM": 25,
+    "totalDistanceKm": 29.326,
+    "totalGainM": 2428,
+    "totalLossM": 2423,
+    "minElevationM": 4,
+    "maxElevationM": 523,
+    "bounds": {
+      "maxlat": 28.644225960597396,
+      "maxlon": 121.31803999654949,
+      "minlat": 28.611849015578628,
+      "minlon": 121.2726519908756
+    },
+    "projection": {
+      "preferredMethod": "gps_nearest_route_point_with_forward_window",
+      "maxTrustedDistanceM": 80,
+      "fallbackMethod": "workout_distance_estimate",
+      "antiJumpBacktrackPoints": 20,
+      "antiJumpForwardPoints": 120
+    }
+  },
+  "stations": [
+    {
+      "id": "CP1",
+      "name": "药山村",
+      "km": 6.768,
+      "gainM": 592,
+      "target": "08:27",
+      "cutoff": null,
+      "point": 256
+    },
+    {
+      "id": "CP2",
+      "name": "黄绾纪念馆",
+      "km": 13.231,
+      "gainM": 1022,
+      "target": "09:24",
+      "cutoff": "10:35",
+      "point": 505
+    },
+    {
+      "id": "CP3",
+      "name": "唐家岙",
+      "km": 18.367,
+      "gainM": 1441,
+      "target": "10:12",
+      "cutoff": "11:35",
+      "point": 702
+    },
+    {
+      "id": "CP4",
+      "name": "老鼠沿杠",
+      "km": 23.207,
+      "gainM": 2067,
+      "target": "11:10",
+      "cutoff": "12:50",
+      "point": 886
+    },
+    {
+      "id": "FINISH",
+      "name": "九峰公园西大...",
+      "km": 29.326,
+      "gainM": 2428,
+      "target": "12:05",
+      "cutoff": "14:05",
+      "point": 1104
+    }
+  ]
+}

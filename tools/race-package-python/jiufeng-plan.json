@@ -1,0 +1,76 @@
+{
+  "raceName": "黄岩九峰越野大师赛最终版",
+  "shortName": "九峰大师",
+  "raceId": "huangyan-jiufeng-30k",
+  "stations": [
+    {
+      "id": "CP1",
+      "targetElapsedMin": 67,
+      "targetClockTime": "08:27",
+      "segmentPlan": {
+        "distanceKm": 6.84,
+        "gainM": 558,
+        "lossM": 515,
+        "elapsedMin": 67,
+        "paceSecPerKm": 561
+      }
+    },
+    {
+      "id": "CP2",
+      "targetElapsedMin": 124,
+      "targetClockTime": "09:24",
+      "cutoffElapsedMin": 195,
+      "cutoffClockTime": "10:35",
+      "segmentPlan": {
+        "distanceKm": 6.37,
+        "gainM": 364,
+        "lossM": 377,
+        "elapsedMin": 57,
+        "paceSecPerKm": 512
+      }
+    },
+    {
+      "id": "CP3",
+      "targetElapsedMin": 172,
+      "targetClockTime": "10:12",
+      "cutoffElapsedMin": 255,
+      "cutoffClockTime": "11:35",
+      "segmentPlan": {
+        "distanceKm": 5.3,
+        "gainM": 286,
+        "lossM": 365,
+        "elapsedMin": 48,
+        "paceSecPerKm": 510
+      }
+    },
+    {
+      "id": "CP4",
+      "targetElapsedMin": 230,
+      "targetClockTime": "11:10",
+      "cutoffElapsedMin": 330,
+      "cutoffClockTime": "12:50",
+      "segmentPlan": {
+        "distanceKm": 4.58,
+        "gainM": 521,
+        "lossM": 103,
+        "elapsedMin": 57,
+        "paceSecPerKm": 716
+      }
+    },
+    {
+      "id": "FINISH",
+      "name": "九峰公园西大...",
+      "targetElapsedMin": 285,
+      "targetClockTime": "12:05",
+      "cutoffElapsedMin": 405,
+      "cutoffClockTime": "14:05",
+      "segmentPlan": {
+        "distanceKm": 6.21,
+        "gainM": 350,
+        "lossM": 689,
+        "elapsedMin": 54,
+        "paceSecPerKm": 529
+      }
+    }
+  ]
+}
