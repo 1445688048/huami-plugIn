@@ -1,0 +1,11 @@
+node_modules/
+dist/
+build/
+*.log
+.DS_Store
+coverage/
+.next/
+pnpm-lock.yaml
+yarn.lock
+.env
+.env.local
